@@ -1,14 +1,14 @@
 import os
 
-TEXT = "I should've sat with you in Dad's hospital room instead of texting you 'level 3' like that counted as showing up."
+SENTENCE = "mom im in the driveway, you were right about him, can i come in"
 
 
-def main():
-    # One unsent sentence, written exactly as the text itself.
+def run():
+    # Raw text voice, present-tense scene, consequence last.
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT.strip() + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(SENTENCE.strip() + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    run()
